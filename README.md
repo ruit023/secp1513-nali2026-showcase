@@ -4,11 +4,7 @@
 
 **My personal SECP1513 (Technology and Information System) archive covering *ElektroTutor AI*, my interview with Dr. Muhammad Afandi Azmi, AI avatar & video editing workflow, and deep reflections.**
 
-<p align="center">
-  <img src="[https://img.shields.io/badge/Course-SECP1513_TIS-D4AF37?style=flat-square&logo=github&logoColor=141414&labelColor=141414](https://img.shields.io/badge/Course-SECP1513_TIS-D4AF37?style=flat-square&logo=github&logoColor=141414&labelColor=141414)" alt="Course" />
-  <img src="[https://img.shields.io/badge/Event-NALI_2026-D4AF37?style=flat-square&labelColor=141414](https://img.shields.io/badge/Event-NALI_2026-D4AF37?style=flat-square&labelColor=141414)" alt="Event" />
-  <img src="[https://img.shields.io/badge/Poster-ElektroTutor_AI-D4AF37?style=flat-square&labelColor=141414](https://img.shields.io/badge/Poster-ElektroTutor_AI-D4AF37?style=flat-square&labelColor=141414)" alt="Poster" />
-  <img src="[https://img.shields.io/badge/Tey_Hao_Rui-A26CS0398-D4AF37?style=flat-square&labelColor=141414](https://img.shields.io/badge/Tey_Hao_Rui-A26CS0398-D4AF37?style=flat-square&labelColor=141414)" alt="Author" />
+<p align="center">**`Course:`** SECP1513 TIS · **`Event:`** NALI 2026 · **`Poster:`** ElektroTutor AI · **`Author:`** Tey Hao Rui (`A26CS0398`)
 </p>
 
 *NALI 2026 (New Academia Learning Innovation) · Theme: **Human-AI Synergy in Pedagogy** · Oct 28–29, 2026 · Dewan Sultan Iskandar, UTM Johor Bahru*
