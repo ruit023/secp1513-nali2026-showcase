@@ -2,23 +2,31 @@
 
 # ⚡ NALI 2026 Process Log — Tey Hao Rui
 
-**My personal SECP1513 (Technology and Information System) archive covering *ElektroTutor AI*, my interview with Dr. Muhammad Afandi Azmi, AI avatar & video editing workflow, and deep reflections.**
-
-<p align="center">**`Course:`** SECP1513 TIS · **`Event:`** NALI 2026 · **`Poster:`** ElektroTutor AI · **`Author:`** Tey Hao Rui (`A26CS0398`)
+<p align="center">
+  <b>My personal SECP1513 (Technology and Information System) archive covering <i>ElektroTutor AI</i>, my interview with Dr. Muhammad Afandi Azmi, AI avatar & video editing workflow, and deep reflections.</b>
 </p>
 
-*NALI 2026 (New Academia Learning Innovation) · Theme: **Human-AI Synergy in Pedagogy** · Oct 28–29, 2026 · Dewan Sultan Iskandar, UTM Johor Bahru*
+<p align="center">
+  <img src="https://img.shields.io/badge/Course-SECP1513_TIS-0F172A?style=for-the-badge&logo=bookstack&logoColor=38BDF8" alt="Course" />
+  <img src="https://img.shields.io/badge/Event-NALI_2026-0284C7?style=for-the-badge&logo=sparkles&logoColor=white" alt="Event" />
+  <img src="https://img.shields.io/badge/Poster-ElektroTutor_AI-0D9488?style=for-the-badge&logo=openai&logoColor=white" alt="Poster" />
+  <img src="https://img.shields.io/badge/Tey_Hao_Rui-A26CS0398-D4AF37?style=for-the-badge&logo=github&logoColor=141414" alt="Author" />
+</p>
+
+<p align="center">
+  <i>NALI 2026 (New Academia Learning Innovation) · Theme: <b>Human-AI Synergy in Pedagogy</b> · Oct 28–29, 2026 · Dewan Sultan Iskandar, UTM Johor Bahru</i>
+</p>
 
 </div>
 
 ---
 
 <div align="center">
-  <a href="[https://www.youtube.com/watch?v=_jAPp9ZF97w](https://www.youtube.com/watch?v=_jAPp9ZF97w)" target="_blank">
+  <a href="https://www.youtube.com/watch?v=_jAPp9ZF97w" target="_blank">
     <img src="Gemini_Generated_Image_d0xr28d0xr28d0xr.jpg" alt="SECP1513 | NALI 2026 — AI-Human Synergy in Pedagogy" width="88%" />
   </a>
   <br />
-  <sub><em>Click the cover above to watch the full video on YouTube · Meetarik Group 2</em></sub>
+  <sub><em>🎬 Click the cover above to watch the full video on YouTube · Meetarik Group 2</em></sub>
 </div>
 
 ---
